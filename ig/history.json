@@ -243,6 +243,24 @@
    "slot": "extra",
    "kind": "puzzle",
    "hook": "Place the T 👀 Where does it clear? / Did you see it? 👇 / Next one's easier 😌 (posted by hand request)"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 0,
+   "kind": "puzzle",
+   "hook": "Where does this piece go? Only ONE spot clears a line / Then COMBO 4 💥 Did you get it? 👇 (motion opener, 3-block column)"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 1,
+   "kind": "meme",
+   "hook": "Mom: Dinner's ready! 🍛 Me: 2 minutes, Mummy / The 2 minutes: 👇 / Combo 5 😤 Dinner: cold 💀"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": 2,
+   "kind": "satisfying",
+   "hook": "Blink and this row is gone ✨ / ...another one 😌 / and one more 🌸 (Adventure)"
   }
  ]
 }
