@@ -261,6 +261,24 @@
    "slot": 2,
    "kind": "satisfying",
    "hook": "Blink and this row is gone ✨ / ...another one 😌 / and one more 🌸 (Adventure)"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 0,
+   "kind": "puzzle",
+   "hook": "Only 2 pieces left 👀 Can you clear a column? / This one 💥 Did you see it? / Comment your answer 👇 (Zen, 3-block + single fill column 6)"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 1,
+   "kind": "meme",
+   "hook": "December plans 📝 gym, books, early nights / December reality: 👇 / COMBO 6 💥 Gym: tomorrow 💀"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": 2,
+   "kind": "satisfying",
+   "hook": "Watch this combo climb to 5 💥 / 2… / 3… / 4… / 5 🌸 (count-up, Classic)"
   }
  ]
 }
